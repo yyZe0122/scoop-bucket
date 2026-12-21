@@ -1,19 +1,19 @@
 {
-    "version": "2.4.2",
+    "version": "2.4.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yyZe0122/StarsCode/releases/download/v2.4.2/StarsCode-CLI-2.4.2-Windows-x64.zip",
+            "url": "https://github.com/yyZe0122/StarsCode/releases/download/v2.4.3/StarsCode-CLI-2.4.3-Windows-x64.zip",
             "bin": [
                 "starscode.exe"
             ],
-            "hash": "b333f8730ad9b2c90ca3f35958cd983a0dbd0605e00788194395f4cef420b65e"
+            "hash": "7ab4681f65f9555a211e00274dcb0f14f3a95557f54c45fd143b5d442f6edc78"
         },
         "arm64": {
-            "url": "https://github.com/yyZe0122/StarsCode/releases/download/v2.4.2/StarsCode-CLI-2.4.2-Windows-ARM64.zip",
+            "url": "https://github.com/yyZe0122/StarsCode/releases/download/v2.4.3/StarsCode-CLI-2.4.3-Windows-ARM64.zip",
             "bin": [
                 "starscode.exe"
             ],
-            "hash": "3280a43dda800c478dd269b7ac6c46a8ad70ea2569273e36eda6497caf2869e4"
+            "hash": "ead90187b9413834cfebe90b18539edc6c146ab4146eaa769f5ecd899203a42a"
         }
     },
     "homepage": "https://github.com/yyZe0122/StarsCode",
